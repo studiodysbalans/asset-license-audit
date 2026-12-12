@@ -38,6 +38,7 @@ For each asset: name, type, author, source (URL), where it is used. Input: asset
 - Rule: self-host, or get user consent before loading.
 - Reference: LG München I, 20 Jan 2022, 3 O 17493/20 (Google Fonts, IP address = personal data).
 - Do not cite newer rulings or opinions without verifying the source.
+- Poland: GDPR is called RODO there; the supervisory authority is UODO. For Polish projects write "RODO (GDPR)" in reports and check against RODO and Polish law (e.g. rules on cookies and similar technologies), not only the English-language GDPR text. Verify the current Polish provisions before citing article numbers.
 
 ### 6. Proposed fixes
 After the report, propose concrete fixes. Never apply them without the user's confirmation.
@@ -86,6 +87,7 @@ Dla każdego assetu: nazwa, typ, autor, źródło (URL), gdzie użyty. Wejście:
 - Zasada: self-hosting albo zgoda użytkownika przed załadowaniem.
 - Odniesienie: LG München I, 20.01.2022, 3 O 17493/20 (Google Fonts, IP = dane osobowe).
 - Nie cytuj nowszych orzeczeń ani opinii bez sprawdzenia źródła.
+- Polska: stosuj RODO (po angielsku GDPR), organem nadzorczym jest UODO. W raportach dla polskich projektów pisz "RODO", a zgodność sprawdzaj z RODO i prawem polskim (np. przepisy o plikach cookies i podobnych technologiach), nie tylko z angielskim tekstem GDPR. Przed podaniem numerów artykułów zweryfikuj aktualne polskie przepisy.
 
 ### 6. Proponowane poprawki
 Po raporcie zaproponuj konkretne poprawki. Nigdy nie wprowadzaj ich bez zgody użytkownika.
