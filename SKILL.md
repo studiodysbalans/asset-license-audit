@@ -21,7 +21,7 @@ For each asset: name, type, author, source (URL), where it is used. Input: asset
 - Is web / app / print use and modification allowed? Is redistribution of the files allowed (e.g. in a public repo)?
 - Fonts must be self-hosted, never loaded from a CDN.
 - Search the code for: fonts.googleapis.com, fonts.gstatic.com, @import url(, <link ...fonts...>.
-  PowerShell: `Select-String -Path .\* -Pattern "fonts.googleapis|fonts.gstatic" -Recurse`
+  PowerShell: `Get-ChildItem -Path . -Recurse -File | Select-String -Pattern "fonts.googleapis|fonts.gstatic"`
 
 ### 3. Music and SFX
 - CC0: record the page URL, download date, and proof of the license.
@@ -70,7 +70,7 @@ Dla każdego assetu: nazwa, typ, autor, źródło (URL), gdzie użyty. Wejście:
 - Czy wolno użycie na stronie / w aplikacji / w druku i modyfikacje? Czy wolno rozpowszechniać same pliki (np. w publicznym repo)?
 - Fonty hostowane lokalnie (self-hosting), nigdy z CDN.
 - Szukaj w kodzie: fonts.googleapis.com, fonts.gstatic.com, @import url(, <link ...fonts...>.
-  PowerShell: `Select-String -Path .\* -Pattern "fonts.googleapis|fonts.gstatic" -Recurse`
+  PowerShell: `Get-ChildItem -Path . -Recurse -File | Select-String -Pattern "fonts.googleapis|fonts.gstatic"`
 
 ### 3. Muzyka i SFX
 - CC0: zapisz URL strony, datę pobrania i dowód licencji.
