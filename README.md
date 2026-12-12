@@ -54,8 +54,13 @@ Możesz podać folder projektu albo listę assetów i planowane użycie (klient,
 ```
 asset-license-audit/
 ├── SKILL.md    # instrukcja skilla (PL + EN)
+├── LICENSE     # licencja MIT
 └── README.md   # ten plik
 ```
+
+## Licencja
+
+[MIT](LICENSE) © Łukasz Grochólski-Grabau / Studio ÐysBalans.
 
 ## Kontakt
 
@@ -119,8 +124,13 @@ You can point it at a project folder or give a list of assets and the intended u
 ```
 asset-license-audit/
 ├── SKILL.md    # the skill instructions (PL + EN)
+├── LICENSE     # MIT license
 └── README.md   # this file
 ```
+
+### License
+
+[MIT](LICENSE) © Łukasz Grochólski-Grabau / Studio ÐysBalans.
 
 ### Contact
 
